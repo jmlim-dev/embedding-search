@@ -1,7 +1,8 @@
 # Embedding Search API
 
 pgvector를 활용해 임베딩 기반 의미 검색을 제공하는 NestJS API입니다.
-OpenAI Embeddings API를 감싼 프록시 엔드포인트도 함께 제공합니다.
+OpenAI Embeddings API를 감싼 프록시 엔드포인트도 함께 제공합니다.  
+관련 블로그 글은 [여기](https://velog.io/@jmlim-dev/Embedding%EA%B3%BC-%EA%B2%80%EC%83%89)에 있습니다.
 
 ## 주요 기능
 
